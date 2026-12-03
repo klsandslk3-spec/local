@@ -1,2 +1,1 @@
-#this is my local kushal laptop
-git
+#this is my local kushal laptops
